@@ -1,0 +1,16 @@
+[gd_scene load_steps=4 format=3 uid="uid://b6nfei0fbxr4d"]
+
+[ext_resource type="Script" uid="uid://j32ni225lv25" path="res://scripts/static_car.gd" id="1_mcn6g"]
+[ext_resource type="Texture2D" uid="uid://b8fq8sgkmu4dx" path="res://assets/graphics/objects/green car.png" id="2_dg5x0"]
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_5um4e"]
+size = Vector2(12, 2)
+
+[node name="StaticCar" type="StaticBody2D"]
+script = ExtResource("1_mcn6g")
+
+[node name="Sprite2D" type="Sprite2D" parent="."]
+texture = ExtResource("2_dg5x0")
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="."]
+shape = SubResource("RectangleShape2D_5um4e")
